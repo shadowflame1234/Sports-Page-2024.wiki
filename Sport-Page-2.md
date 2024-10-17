@@ -1,0 +1,49 @@
+<html>
+  <head>
+  Welcome to Sports Website!
+  <link href="style.css" type = "text/css" rel = "stylesheet">
+<style = "body/css">
+body{background: navy;color: White;}
+img{width= 500px; height= 400px;}
+.Wiz{color: Gold;}
+.video{
+  background-color: Gold;
+}
+</style>
+      </head>
+      <body>
+    <h1>
+          Sports Page 2024(Comets)
+    </h1>
+    <h2>
+          <u>Solon Football 2024</u>
+    </h2>
+       <img src = "data:image/jpeg;base64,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"/>       
+          <p>     
+      Solon Comets have seldom been a top contender in the all state competition of football. But this year a delightful coach Wiz made the announcement after the game of Shaker Heights with a optimistic attitude, announcing talented players and telling how much their team rose through the ranks. After their second victory at Strongsville, Wisniewski makes bet to keep up the trend via two leading roles, optimistic spirit and hardwork, both of which he pronounces attributes to leading successes in the game of football. As the next game approaches this Friday, the highly exalted coach intends to keep his team at optimum balance between mental and physical to ensure a successful team victory against Nordonia.
+        </p>
+  </body>
+  <h3 class = "Wiz">
+    Information about SC football
+  </h3>
+  <ol>
+    <li>Roster: <a href="https://www.maxpreps.com/oh/solon/solon-comets/football/roster/">Visit MaxPreps.com</a> or 
+      <a href="https://drive.google.com/file/d/19ZTCH68lVBcsdT128i7YvBJvh9i7EiKy/view?usp=drive_link">Visit solonschools.org</a></li>
+      <li>Varsity Athletics 10-12</li>
+      <li>State ranking: #218 currently vs. Last year: #307</li>
+    <li>Freshman: <a href="https://drive.google.com/file/d/1qjh93M_CQ462fZNi1UP3PCdJ-agvvSWX/view?usp=drive_link">Visit solonschools.org</a></li>
+    </ol>
+  <h3 id = "section">
+    Other information
+      <h3>
+        <li>Contact information: <a href="https://mail.google.com/mail/u/0/?fs=1&tf=cm&source=mailto&to=brianwisniewski@solonboe.org"> Reach out to Head Coach</a></li>
+      <button class= "video">
+          <a href="https://www.youtube.com/watch?v=4-kZ0zHVCGo">Video #1</a>
+        </button>
+    </h3>
+      
+    </h3>
+    <h2>
+      DEFENSE!
+    </h2>
+</html>
